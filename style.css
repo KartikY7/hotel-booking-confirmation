@@ -1,2 +1,176 @@
-.attribution { font-size: 0.6875rem; text-align: center; }
-.attribution a { color: hsl(228, 45%, 44%); }
+/* ===========================
+   CSS RESET
+=========================== */
+
+/* 1. Universal reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 2. Responsive images */
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* 3. Lists */
+ul,
+ol {
+  list-style: none;
+}
+
+/* 4. Links */
+a {
+  text-decoration: none;
+}
+
+/* 5. Buttons */
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+/* 6. Form elements */
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+/* ===========================
+   CSS VARIABLES
+=========================== */
+
+:root {
+  /* =========================
+     Colors
+  ========================= */
+
+  /* Neutral */
+  --clr-neutral-900: hsl(33, 15%, 15%);
+  --clr-neutral-800: hsl(33, 22%, 20%);
+  --clr-neutral-700: hsl(32, 20%, 29%);
+  --clr-neutral-600: hsl(33, 17%, 41%);
+  --clr-neutral-400: hsl(36, 22%, 86%);
+  --clr-neutral-200: hsl(30, 24%, 93%);
+  --clr-neutral-100: hsl(35, 60%, 96%);
+  --clr-neutral-50: hsl(40, 60%, 98%);
+  --clr-neutral-0: hsl(0, 0%, 100%);
+
+  /* Sun */
+  --clr-sun-500: hsl(42, 83%, 58%);
+  --clr-sun-300: hsl(44, 84%, 75%);
+  --clr-sun-200: hsl(45, 100%, 74%);
+  --clr-sun-50: hsl(41, 100%, 93%);
+
+  /* Terracotta */
+  --clr-terracotta-700: hsl(15, 69%, 37%);
+  --clr-terracotta-600: hsl(15, 74%, 41%);
+  --clr-terracotta-500: hsl(18, 62%, 47%);
+  --clr-terracotta-400: hsl(22, 72%, 56%);
+
+  /* Blue */
+  --clr-blue-500: hsl(230, 49%, 56%);
+
+  /* Rose */
+  --clr-rose-500: hsl(340, 48%, 52%);
+
+
+   /* =========================
+     Typography
+  ========================= */
+   /* Font families */
+  --ff-fraunces: "Fraunces", serif;
+  --ff-dm-sans: "DM Sans", sans-serif;
+  --ff-dm-mono: "DM Mono", monospace;
+
+    /* Font Weights */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+
+  /* Font Sizes */
+  --fs-body: 0.875rem; /* 14px */
+
+
+    /* =========================
+       Spacing
+  ========================= */
+
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+
+
+    /* =========================
+     Border Radius
+  ========================= */
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+
+
+    /* =========================
+     Shadows
+  ========================= */
+
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 6px 12px rgba(0, 0, 0, 0.12);
+  --shadow-lg: 0 12px 24px rgba(0, 0, 0, 0.16);
+
+
+    /* =========================
+     Transitions
+  ========================= */
+
+  --transition-default: 300ms ease;
+}
+
+
+/* ===========================
+   GLOBAL STYLES
+=========================== */
+
+body {
+    font-family: var(--ff-dm-sans);
+    font-size: var(--fs-body);
+    color: var(--clr-neutral-900);
+    background-color: var(--clr-neutral-50);
+    line-height: 1.5;
+    min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--ff-fraunces);
+  line-height: 1.2;
+  color: var(--clr-neutral-900);
+}
+
+p {
+    line-height: 1.5;
+    color: var(--clr-neutral-600);
+}
+
+button {
+    font: inherit;
+    transition: var(--transition-default);
+    cursor: pointer;
+}
+
+main {
+    
+}
