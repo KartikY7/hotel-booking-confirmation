@@ -119,6 +119,7 @@ select {
   --radius-md: 0.5rem;
   --radius-lg: 0.75rem;
   --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
 
   /* =========================
      Shadows
@@ -165,14 +166,8 @@ p {
 }
 
 button {
-  font: inherit;
   transition: var(--transition-default);
-  cursor: pointer;
 }
-
-main {
-}
-
 
 /* ===========================
    LAYOUT
@@ -188,7 +183,6 @@ main {
 }
 
 .sidebar {
-    width: 820px;
     display: flex;
     flex-direction: column;
     padding: var(--space-lg);
@@ -197,7 +191,12 @@ main {
 }
 
 .sidebar-footer {
-    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    text-transform: uppercase;
+    font-family: var(--ff-dm-mono);
+    font-size: 0.8125rem;
+    gap: var(--space-sm-md);
 }
 
 .dark-sun {
@@ -217,13 +216,11 @@ i {
     align-items: center;
     gap: var(--space-sm);
     /* border-bottom: 1px dashed var(--clr-neutral-400); */
-    /* padding-bottom: 4px; */;
-    /* background-color: yellow; */
+    /* padding-bottom: 4px;; */
 }
 
 .logo {
     font-family: var(--ff-fraunces);
-    /* font-size: 1.5rem; */
     font-weight: var(--fw-regular);
     margin-bottom: var(--space-xl);
     line-height: 1;
@@ -233,7 +230,6 @@ i {
 
 .logo .logo-top {
     display: block;
-
     font-style: italic;
     font-size: x-large;
     color: var(--clr-terracotta-600);
@@ -241,7 +237,6 @@ i {
 
 .logo .logo-bottom {
     display: block;
-
     font-weight: var(--fw-semibold);
     font-size: x-large;
 } 
@@ -249,14 +244,13 @@ i {
 nav ul {
     display: flex;
     flex-direction: column;
-    gap: var(--space-sm);
 }
 
 nav a {
     display: flex;
     align-items: center;
     gap: var(--space-md);
-    padding: var(--space-md);
+    padding: var(--space-sm);
     color: var(--clr-neutral-700);
     border-radius: var(--radius-sm);
     transition: var(--transition-default);
@@ -268,26 +262,18 @@ nav a {
     align-items: center;
     margin-left: auto;
     font-family: var(--ff-fraunces);
-    min-width: 24px;
-    height: 24px;
-    padding: 0 var(--space-sm);
+    min-width: 18px;
+    height: 18px;
     border-radius: 50%;
     background-color: var(--clr-terracotta-500);
     color: var(--clr-neutral-400);
-
-}
-
-.active {
-    border-top: 1px dashed var(--clr-neutral-400);
-    /* margin-top: 30px; */
-    /* padding-top: 40px; */
+    font-size: 0.625rem;
 }
 
 nav a.active {
     background-color: var(--clr-neutral-100);
     color: var(--clr-neutral-900);
     font-weight: var(--fw-medium);
-
 }
 
 nav a:hover {
@@ -298,16 +284,25 @@ nav a:hover {
     display: flex;
     flex-direction: column;
     width:  270px;
-    /* height: auto; */
-    gap: var(--space-sm);
+    min-height: 145px;
     padding: var(--space-md);
-    
+    padding-bottom: 24px;
     background-color: var(--clr-sun-300);
     border-radius: var(--radius-xl);
     position: relative;
     overflow: hidden;
-    /* margin-top: auto; */
-    /* border-bottom: 1px dashed var(--clr-neutral-400); */
+    margin-top: 535px;    
+    margin-bottom: 62px;
+    border-bottom: 1px dashed var(--clr-neutral-400);
+}
+
+.weather::after {
+    content: "";
+    position: absolute;
+    bottom: -2px; 
+    left: 0;
+    width: 100%;
+    border-bottom: 1px dashed red;
 }
 
 .upper-weather-card {
@@ -328,7 +323,6 @@ nav a:hover {
 .weather p:nth-child(2) {
     font-family: var(--ff-fraunces);
     font-size: 2.5rem;
-    /* font-weight: var(--fw-semibold); */
     color: var(--clr-neutral-900);
 }
 
@@ -349,7 +343,6 @@ header {
     grid-template-areas:
         "status actions"
         "title actions";
-    /* align-items:start; */
     row-gap: var(--space-sm);
     margin-bottom: var(--space-xl);
 }
@@ -369,23 +362,18 @@ header {
     color:var(--clr-neutral-600);
 }
 
-/* header h1 {
-    grid-area: title;
- font-weight: var(--fw-regular);
-     font-size: clamp(2.5rem, 5vw, 4rem);
-} */
-
 .header-actions {
     grid-area: actions;
     display:flex;
-    gap:var(--space-sm);
+    gap:var(--space-md);
     justify-self: end;
     align-self: start;
 }
 
 .page-header h1{
     grid-area: title;
-    font-size: clamp(2.5rem, 5vw, 4rem);
+    /* font-size: clamp(2.5rem, 5vw, 4rem); */
+    font-size: 2.5rem;
     font-weight: var(--fw-regular);
 }
 
@@ -403,7 +391,7 @@ button {
     padding: var(--space-sm) var(--space-md);
     background-color: var(--clr-neutral-0);
     border: 1px solid var(--clr-neutral-400);
-    border-radius: var(--radius-xl);
+    border-radius: var(--radius-2xl);
 }
 
 button:hover {
@@ -413,24 +401,32 @@ button:hover {
 
 .booking-section {
     display: flex;
+    flex-wrap: nowrap;
+    /* position: relative; */
     /* gap: var(--space-lg); */
+    /* margin-left: var(--space-7xl); */
+    padding: 0 152px;
+    padding-top: 3rem;
+    padding-bottom: 4rem;   
 }
 
 .receipt-card,
 .welcome-card {
     background-color: var(--clr-neutral-0);
     box-shadow: var(--shadow-md);   
+    flex: 1 1 0;
+    min-width: 0;
 }
 
 .receipt-card {
     display: flex;
     flex-direction: column;
     gap: var(--space-md);
-    flex: 1.25;
+    flex: 1.65;
     padding: var(--space-lg);
     border-radius: var(--radius-xl);
     margin-bottom: var(--space-xl);
-    transform: rotate(-3deg);
+    transform: rotate(-3deg) scaleX(1.09) scaleY(0.95);
 }
 
 .receipt-card h2 {
@@ -439,8 +435,7 @@ button:hover {
     font-size: var(--fs-body);
     text-transform: uppercase;
     font-family:  var(--ff-dm-mono);
-    letter-spacing: var(--space-xxs);
-
+    letter-spacing: var(--space-xs);
 }
 
 .receipt-card h3 {
@@ -451,6 +446,7 @@ button:hover {
     position: relative;
     top: -34px;
     font-size: x-large;
+    font-weight: var(--fw-regular);
 }
 
 .receipt {
@@ -467,13 +463,14 @@ button:hover {
 .receipt-id {
     font-size: 0.875rem;
     color: var(--clr-neutral-600);
+    font-family: var(--ff-dm-mono);
 }
 
 .date {
     display: flex;
     /* justify-content: space-between; */
     justify-content: center;
-    gap: var(--space-7xl);
+    gap: var(--space-xl);
 }
 
 .date-item {
@@ -483,9 +480,7 @@ button:hover {
     place-items: center;
 }
 
-.date-item 
-
-.label {
+.date-item .label {
     font-size: 0.75rem;
     text-transform: uppercase;
     letter-spacing: 2px;
@@ -512,6 +507,7 @@ button:hover {
 .price-row {
     display: flex;
     justify-content: space-between;
+    font-family: var(--ff-dm-mono);
 }
 
 .pricing-section {
@@ -521,7 +517,8 @@ button:hover {
     border-top: 1px dashed var(--clr-neutral-400);
     padding-top: var(--space-sm);
     margin-top: var(--space-sm);
-}
+    letter-spacing: -1px;
+    }
 
 .price-row-total {
     display: flex;
@@ -559,9 +556,9 @@ button:hover {
 .welcome-card {
     display: flex;
     flex-direction: column;
-    flex: 1.25;
+    flex: 1.88;
 
-    gap: var(--space-lg);
+    gap: var(--space-xl);
     padding: var(--space-xl);
 
     background: linear-gradient(
@@ -570,15 +567,20 @@ button:hover {
         var(--clr-terracotta-500) 45%,
         var(--clr-terracotta-600) 100%
     );
+     /* padding: var(--space-lg) var(--space-xl) var(--space-md); */
 
     color: var(--clr-neutral-50);
 
     border-radius: var(--radius-xl);
-    box-shadow: var(--shadow-lg);
+    /* box-shadow: var(--shadow-lg); */
+     /* box-shadow: 0 25px 60px hsla(18, 90%, 50%, 0.35); */
+     box-shadow:
+        0 25px 60px hsla(18, 85%, 45%, 0.35),
+        0 10px 30px hsla(15, 70%, 35%, 0.25);
 
-    margin-bottom: var(--space-lg);
+    margin-bottom: var(--space-xl);
 
-    transform: rotate(5deg);
+    transform: rotate(5deg) scale(0.95, 0.97);
 }
 .welcome-header {
     display: flex;
@@ -612,22 +614,17 @@ button:hover {
 }
 
 .hover-label {
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    gap: var(--space-sm);
-    margin-top:var(--space-7xl);
-
-    font-size:11px;
-    letter-spacing:1px;
-    text-transform:uppercase;
-    color: var(--clr-neutral-600);
-    font-family: var(--ff-dm-sans);
-    position: absolute;
-    left: 72%;
-    bottom: -175px;
-    /* transform: translateX(-50%); */
-    user-select:none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    color: var(--clr-neutral-500);
+    margin:40px auto;
+    margin-top: -90px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+     transform: translateX(-20px);
 }
 
 .fan-image {
@@ -636,31 +633,35 @@ button:hover {
 }
 
 .note {
-    font-size: var(--space-md);
+    font-size: var(--space-lg);
     color: var(--clr-sun-300);
     font-family: var(--ff-fraunces);
+    font-style: italic;
 }
 
 .host-name {
     font-family: var(--ff-fraunces);
-    font-size: var(--space-xl);
+    font-size: var(--space-2xl);
     color: var(--clr-neutral-400);
-    margin-top: calc(var(--space-md) * -1);
+    margin-top: calc(var(--space-xl) * -1);
+    font-style: italic;
 }
 
 .welcome-card p {
     color: var(--clr-neutral-400);   
+    font-size: var(--space-md);
 }
 
 .welcome-card p:not(.host-name):not(.label):not(.room-name) {
     line-height: 1.7;
+
 }
 
 .label {
     text-transform: uppercase;
     letter-spacing: 0.08em;
     font-size: 0.75rem;
-    color: var(--clr-neutral-600);
+    color: var(--clr-neutral-400);
 }
 
 .room-name {
@@ -672,6 +673,7 @@ button:hover {
      display: grid;
     grid-template-columns: repeat(3, minmax(360px, 1fr));
     gap: var(--space-lg);
+    /* height: auto; */
 }
 
 .info-description {
@@ -774,7 +776,7 @@ button:hover {
 
 .card-number {
     font-family: var(--ff-fraunces);
-    font-size: var( --space-md);
+    font-size: 21px;
 }
 
 .info-card {
@@ -789,15 +791,15 @@ button:hover {
 }
 
 .info-title {
-    /* display: flex; */
-    font-size: var(--space-lg);
+    font-size: 21px;
     font-family: var(--ff-fraunces);
     color: var(--clr-neutral-900);
+    margin-top: 8px;
 }
 
 .card-heading {
     font-family: var(--ff-dm-mono);
-    font-size: var(--space-sm-md);
+    font-size: 10px;
     font-weight: var(--fw-medium);
     text-transform: uppercase;
     letter-spacing: 2px;
