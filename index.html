@@ -33,32 +33,36 @@
             <span class="logo-bottom">Soleil</span>
           </div>
         </div>
-        <nav>
+        <div class="sidebar-content">
+    <div class="confirm-menu-box">
+        <nav aria-label="Sidebar navigation">
           <ul>
             <li>
-              <a href="#" class="active">
+              <a class="menu-box-option" href="#" >
+               
                 <img src="assets/images/icon-bed.svg" alt="Bed" />
                 <span>Your stay</span>
                 <span class="badge">1</span>
+              
               </a>
             </li>
 
             <li>
-              <a href="#">
+              <a class="menu-box-option" href="#">
                 <img src="assets/images/icon-house.svg" alt="House" />
                 <span>The house</span>
               </a>
             </li>
 
             <li>
-              <a href="#">
+              <a class="menu-box-option" href="#">
                 <img src="assets/images/icon-pin.svg" alt="Pin" />
                 <span>Around town</span>
               </a>
             </li>
 
             <li>
-              <a href="#">
+              <a class="menu-box-option" href="#">
                 <img
                   src="assets/images/icon-breakfast-outline.svg"
                   alt="Breakfast"
@@ -68,30 +72,37 @@
             </li>
 
             <li>
-              <a href="#">
+              <a class="menu-box-option" href="#">
                 <img src="assets/images/icon-mail.svg" alt="Messages" />
                 <span>Messages</span>
               </a>
             </li>
           </ul>
         </nav>
+    </div>
+          <div class="menu-weather-info">
         <section class="weather">
           <div>
             <span class="upper-weather-card">Today in Cassis</span>
             <img
-              class="bigger-sun"
+              class="weather-icon"
               src="assets/images/icon-weather.svg"
               alt="Sun"
             />
           </div>
-          <p>27&deg</p>
-          <p>Sunny · light breeze</p>
+          <p>27&deg;</p>
+          <span class="lower-weather-card">Sunny · light breeze</span>
         </section>
         <footer class="sidebar-footer">
           <p>Est. 1987</p>
-          <p>Maison Soleil · 12 Rue des Oliviers · Cassis</p>
+          <div>
+          <p>Maison Soleil · 12 Rue des</p>
+          <p>Oliviers · Cassis</p>
+          </div>
           <p>© 2026 Maison Soleil</p>
         </footer>
+        </div>
+        </div>
       </aside>
       <!-- ================= Main Content ================= -->
       <section class="content">
@@ -99,10 +110,10 @@
         <header class="page-header">
           <p class="status">Booking · Confirmed</p>
           <div class="header-top">
-            <h1>Bienvenue, <i>Lucia.</i></h1>
+            <h1>Bienvenue, <em>Lucia.</em></h1>
             <div class="header-actions">
-              <button type="button">Print receipt</button>
-              <button type="button">Add to calendar</button>
+              <button type="button" class="white-btn">Print receipt</button>
+              <button type="button" class="black-btn">Add to calendar</button>
             </div>
           </div>
         </header>
@@ -113,7 +124,7 @@
             <div class="receipt">
               <h2>Receipt</h2>
               <div class="receipt-info">
-                <p class="receipt-number">№&nbsp;&nbsp;&nbsp;MS-2026</p>
+                <p class="receipt-number">No MS-2026</p>
                 <p class="receipt-id">0421-AH</p>
               </div>
             </div>
@@ -134,15 +145,15 @@
             <div class="pricing-section">
               <div class="price-row">
                 <span> Room · La Garrigue × 4 nights </span>
-                <span> €620.00 </span>
+                <span class="stay-prices"> €620.00 </span>
               </div>
               <div class="price-row">
                 <span> Breakfast &times 2 guests </span>
-                <span> €96.00 </span>
+                <span class="stay-prices"> €96.00 </span>
               </div>
               <div class="price-row">
                 <span> Tourist tax </span>
-                <span> €14.40 </span>
+                <span class="stay-prices"> €14.40 </span>
               </div>
               <div class="price-row-total">
                 <span class="total">Total paid</span>
@@ -150,7 +161,7 @@
               </div>
               <div class="payment-footer">
                 <div class="payment-info">Paid · Wise · GBP</div>
-                <img src="assets/images/icon-barcode.svg" alt="Barcode" />
+                <img src="assets/images/icon-barcode.svg" alt="Payment barcode" />
               </div>
             </div>
           </article>
@@ -198,12 +209,17 @@
               </div>
               <span class="card-number"> 01 </span>
             </div>
+
+            <div class="card-content">
+              <div class="card-title">
             <p class="info-title">Check-in from 15:00</p>
             <p class="info-subheader">Sat, 25 April</p>
+            </div>
             <p class="info-description">
               Ring the brass bell by the blue door. If we're at the market, the
               key is in the terracotta pot by the olive tree.
             </p>
+            </div>
           </article>
 
           <article class="info-card">
@@ -220,21 +236,26 @@
               </div>
               <span class="card-number"> 02 </span>
             </div>
+
+            <div class="card-content">
+              <div class="card-title">
             <p class="info-title">Le Soleil · Guest</p>
             <p class="info-subheader">Password below</p>
-            <div class="info-description">
+            </div>
+            <div class="wifi-card-details">
               <div class="info-row">
                 <span class="info-label">Network</span>
-                <span>Le Soleil · Guest</span>
+                <span class="network-name">Le Soleil · Guest</span>
               </div>
 
               <div class="info-row">
                 <span class="info-label">Password</span>
                 <div class="password-group">
-                  <span>soleil-2026</span>
-                  <button class="copy-btn">Copy</button>
+                  <span class="password">soleil-2026</span>
+                  <button type="button" class="copy-btn">Copy</button>
                 </div>
               </div>
+            </div>
             </div>
           </article>
 
@@ -248,12 +269,17 @@
               </div>
               <span class="card-number"> 03 </span>
             </div>
+
+            <div class="card-content">
+              <div class="card-title">
             <p class="info-title">Served 8 - 10:30</p>
             <p class="info-subheader">On the terrace</p>
+            </div>
             <p class="info-description">
               Fresh figs, Marseille honey, pain au levain, and espresso.
               Gluten-free option? Leave a note the night before.
             </p>
+            </div>
           </article>
         </section>
       </section>
@@ -264,7 +290,7 @@
         Frontend Mentor
       </a>
       . Coded by
-      <a href="#"> Kartik Yadav </a>
+      <a href="https://github.com/KartikY7"> Kartik Yadav </a>
     </footer>
   </body>
 </html>
